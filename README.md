@@ -13,7 +13,7 @@ Görev ve Proje Yönetim Sistemi API'si. Node.js ve Express.js ile geliştirilmi
 1. Projeyi indirin:
 
 ```
-git clone REPO_ADRESI
+git clone https://github.com/berfinshahin/taskflow.git
 ```
 
 2. Proje klasörüne girin:
